@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>iPhone Evrimi: 12'den Günümüze | Karşılaştırma ve Özellikler</title>
+
+    <!-- =================================================================
+         GOOGLE ANALYTICS (GA4) TAKİP KODU (gtag.js)
+         Ödevinizde kullanmak için kendi Google Analytics Measurement ID
+         değerinizi 'G-XXXXXXXXXX' yerine yazmanız yeterlidir.
+         ================================================================= -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        // Varsayılan sayfa görüntüleme yapılandırması
+        gtag('config', 'G-XXXXXXXXXX', {
+            'page_title': 'iPhone Evrimi - Karşılaştırma ve Özellikler',
+            'language': 'tr'
+        });
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'San Francisco', 'Helvetica Neue', 'sans-serif'],
+                    },
+                    colors: {
+                        apple: {
+                            bg: '#f5f5f7',
+                            darkBg: '#000000',
+                            card: '#ffffff',
+                            darkCard: '#161617',
+                            blue: '#0071e3',
+                            blueHover: '#0077ed',
+                            text: '#1d1d1f',
+                            subtext: '#6e6e73'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Özel Stil Kuralları -->
+    <style>
+        /* Yatay taşmayı kesinlikle engelle */
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* Glassmorphism Navbar & Alt Tab Bar */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+        }
+        .dark .glass-nav {
+            background: rgba(22, 22, 23, 0.82);
+        }
+
+        /* Mobilde yatay kaydırılabilir filtre çubuğu için scrollbar gizleme */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Ekran boyutuna göre akıcı ölçeklenen Hero başlık */
+        .hero-title {
+            font-size: clamp(2rem, 5vw + 0.8rem, 3.75rem);
+            line-height: 1.12;
+        }
+
+        /* Akıcı paragraf boyutu */
+        .hero-subtitle {
+            font-size: clamp(0.95rem, 1.5vw + 0.5rem, 1.25rem);
+        }
+
+        /* Özel Scrollbar (Masaüstü) */
+        @media (min-width: 768px) {
+            ::-webkit-scrollbar {
+                width: 8px;
+                height: 8px;
+            }
+            ::-webkit-scrollbar-track {
+                background: transparent;
+            }
+            ::-webkit-scrollbar-thumb {
+                background: #86868b;
+                border-radius: 9999px;
+            }
+        }
+
+        /* Gradyan Başlık */
+        .apple-gradient-text {
+            background: linear-gradient(135deg, #1d1d1f 0%, #515154 50%, #0071e3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .dark .apple-gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #a1a1a6 50%, #2997ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Sabit ilk sütun için gölge ayracı */
+        .sticky-col-shadow {
+            box-shadow: 4px 0 12px -4px rgba(0, 0, 0, 0.08);
+        }
+        .dark .sticky-col-shadow {
+            box-shadow: 4px 0 12px -4px rgba(0, 0, 0, 0.45);
+        }
+
+        /* iPhone güvenli alan (safe-area) desteği */
+        .pb-safe {
+            padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+        }
+    </style>
+</head>
+<body class="bg-apple-bg text-apple-text dark:bg-apple-darkBg dark:text-white transition-colors duration-300 antialiased selection:bg-apple-blue selection:text-white pb-20 md:pb-0">
+
+    <!-- 1. ÜST MENÜ / BAŞLIK -->
+    <header class="glass-nav sticky top-0 z-50 border-b border-gray-200/80 dark:border-zinc-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-14 sm:h-16">
+                <!-- Logo / Başlık -->
+                <a href="#" class="flex items-center gap-2.5 group min-h-[44px]" onclick="trackCustomEvent('nav_click', 'logo_home')">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6 text-apple-text dark:text-white transition-transform group-hover:scale-105 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.48-.62.72-1.17 1.9-1.02 3.02 1.1.08 2.2-.55 2.88-1.37z"/>
+                    </svg>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-sm sm:text-base tracking-tight leading-none">iPhone Evrimi</span>
+                        <span class="text-[10px] text-apple-subtext dark:text-zinc-400 leading-tight hidden sm:inline">2020 – 2026 | iPhone 12 → 18 Pro Max & Duo</span>
+                    </div>
+                </a>
+
+                <!-- Masaüstü Navigasyon Bağlantıları -->
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-apple-subtext dark:text-zinc-300">
+                    <a href="#karsilastirma" class="hover:text-apple-text dark:hover:text-white transition-colors py-2">Karşılaştır</a>
+                    <a href="#modeller" class="hover:text-apple-text dark:hover:text-white transition-colors py-2">Tüm Modeller</a>
+                </nav>
+
+                <!-- Karanlık / Aydınlık Tema Değiştirici (Dokunmatik dostu 44x44px) -->
+                <button id="themeToggle" type="button" aria-label="Temayı değiştir"
+                    class="w-11 h-11 flex items-center justify-center rounded-full bg-gray-200/70 dark:bg-zinc-800 text-apple-text dark:text-yellow-300 hover:bg-gray-300/80 dark:hover:bg-zinc-700 transition-all active:scale-95">
+                    <svg id="sunIcon" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                    <svg id="moonIcon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="mainContent">
+        <!-- 2. HERO BÖLÜMÜ -->
+        <section class="relative overflow-hidden py-12 sm:py-20 lg:py-24">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 text-apple-subtext dark:text-zinc-300 shadow-sm mb-5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    2020 – 2026 Güncel Veritabanı (29 Model)
+                </span>
+                <h1 class="hero-title font-bold tracking-tight mb-5 apple-gradient-text">
+                    Bir Efsanenin Evrimi.<br>iPhone 12'den Duo'ya.
+                </h1>
+                <p class="hero-subtitle text-apple-subtext dark:text-zinc-400 max-w-2xl mx-auto mb-8 leading-relaxed">
+                    A14 Bionic'ten değişken diyaframlı A20 Pro'ya, kompakt 5.4 inç gövdeden ultra ince iPhone Air ve katlanabilir iPhone Duo'ya kadar tüm teknik özellikleri yan yana keşfedin.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
+                    <a href="#karsilastirma" onclick="trackCustomEvent('hero_cta', 'go_compare')"
+                        class="w-full sm:w-auto min-h-[46px] flex items-center justify-center px-8 py-3 rounded-full bg-apple-blue hover:bg-apple-blueHover text-white font-medium text-sm sm:text-base shadow-lg shadow-blue-500/20 transition-all active:scale-[0.98]">
+                        Karşılaştırmaya Git
+                    </a>
+                    <a href="#modeller" onclick="trackCustomEvent('hero_cta', 'go_models')"
+                        class="w-full sm:w-auto min-h-[46px] flex items-center justify-center px-8 py-3 rounded-full bg-white dark:bg-zinc-900 text-apple-text dark:text-white border border-gray-300 dark:border-zinc-700 hover:bg-gray-50 dark:hover:bg-zinc-800 font-medium text-sm sm:text-base transition-all active:scale-[0.98]">
+                        Modelleri İncele
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ETKİLEŞİMLİ KARŞILAŞTIRMA ARACI -->
+        <section id="karsilastirma" class="py-10 sm:py-16 border-t border-gray-200/80 dark:border-zinc-800/80 bg-white dark:bg-zinc-950/60 scroll-mt-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mb-2">Yan Yana Karşılaştır</h2>
+                    <p class="text-apple-subtext dark:text-zinc-400 text-sm sm:text-base">
+                        İki veya üç farklı iPhone modelini seçerek ekran, işlemci, kamera, batarya, RAM, depolama, malzeme ve bağlantı özelliklerini anında kıyaslayın.
+                    </p>
+                </div>
+
+                <!-- Seçim Kutuları (Telefonda alt alta / 2'li temiz grid, dokunmatik dostu min-h-[44px]) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 mb-6">
+                    <div class="bg-apple-bg dark:bg-apple-darkCard p-3.5 sm:p-4 rounded-2xl border border-gray-200/80 dark:border-zinc-800">
+                        <label for="compareSlot1" class="block text-xs font-semibold uppercase tracking-wider text-apple-subtext dark:text-zinc-400 mb-1.5">1. Model</label>
+                        <select id="compareSlot1" onchange="handleCompareChange(1, this.value)"
+                            class="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-gray-300 dark:border-zinc-700 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-apple-blue transition">
+                        </select>
+                    </div>
+                    <div class="bg-apple-bg dark:bg-apple-darkCard p-3.5 sm:p-4 rounded-2xl border border-gray-200/80 dark:border-zinc-800">
+                        <label for="compareSlot2" class="block text-xs font-semibold uppercase tracking-wider text-apple-subtext dark:text-zinc-400 mb-1.5">2. Model</label>
+                        <select id="compareSlot2" onchange="handleCompareChange(2, this.value)"
+                            class="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-gray-300 dark:border-zinc-700 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-apple-blue transition">
+                        </select>
+                    </div>
+                    <div class="bg-apple-bg dark:bg-apple-darkCard p-3.5 sm:p-4 rounded-2xl border border-gray-200/80 dark:border-zinc-800 sm:col-span-2 lg:col-span-1">
+                        <label for="compareSlot3" class="block text-xs font-semibold uppercase tracking-wider text-apple-subtext dark:text-zinc-400 mb-1.5">3. Model (İsteğe Bağlı)</label>
+                        <select id="compareSlot3" onchange="handleCompareChange(3, this.value)"
+                            class="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-white dark:bg-zinc-900 border border-gray-300 dark:border-zinc-700 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-apple-blue transition">
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Mobil kaydırma ipucu -->
+                <div class="flex items-center justify-end gap-1.5 text-[11px] text-apple-subtext dark:text-zinc-400 mb-2 md:hidden">
+                    <span>Diğer modeller için tabloyu sağa kaydırın</span>
+                    <svg class="w-3.5 h-3.5 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                    </svg>
+                </div>
+
+                <!-- Karşılaştırma Tablosu (Yatay kaydırılabilir, ilk sütun sabit) -->
+                <div class="overflow-x-auto rounded-2xl sm:rounded-3xl border border-gray-200 dark:border-zinc-800 bg-apple-bg dark:bg-apple-darkCard shadow-sm">
+                    <table class="w-full text-left border-collapse min-w-[560px]">
+                        <thead>
+                            <tr id="compareTableHead" class="border-b border-gray-200 dark:border-zinc-800">
+                                <!-- JS tarafından doldurulur -->
+                            </tr>
+                        </thead>
+                        <tbody id="compareTableBody" class="divide-y divide-gray-200/70 dark:divide-zinc-800/70 text-xs sm:text-sm">
+                            <!-- JS tarafından doldurulur -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TÜM MODELLERİN KART GÖRÜNÜMÜ -->
+        <section id="modeller" class="py-12 sm:py-16 border-t border-gray-200/80 dark:border-zinc-800/80 scroll-mt-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8">
+                    <div>
+                        <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mb-1.5">Tüm iPhone Modelleri</h2>
+                        <p class="text-apple-subtext dark:text-zinc-400 text-sm sm:text-base">
+                            Bir seriyi filtreleyin veya detayları karşılaştırmak için kartlara dokunun.
+                        </p>
+                    </div>
+
+                    <!-- Filtre Butonları (Telefonda yatay kaydırılabilir şerit) -->
+                    <div id="filterBar" class="flex items-center gap-2 overflow-x-auto scrollbar-hide pb-1 -mx-4 px-4 md:mx-0 md:px-0 md:flex-wrap">
+                        <button onclick="setFilter('all')" data-filter="all" class="filter-btn shrink-0 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-apple-text text-white dark:bg-white dark:text-black">
+                            Tümü
+                        </button>
+                        <button onclick="setFilter('standart')" data-filter="standart" class="filter-btn shrink-0 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white dark:bg-zinc-900 text-apple-text dark:text-zinc-300 border border-gray-200 dark:border-zinc-800 hover:bg-gray-100 dark:hover:bg-zinc-800">
+                            Standart
+                        </button>
+                        <button onclick="setFilter('pro')" data-filter="pro" class="filter-btn shrink-0 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white dark:bg-zinc-900 text-apple-text dark:text-zinc-300 border border-gray-200 dark:border-zinc-800 hover:bg-gray-100 dark:hover:bg-zinc-800">
+                            Pro Serisi
+                        </button>
+                        <button onclick="setFilter('special')" data-filter="special" class="filter-btn shrink-0 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white dark:bg-zinc-900 text-apple-text dark:text-zinc-300 border border-gray-200 dark:border-zinc-800 hover:bg-gray-100 dark:hover:bg-zinc-800">
+                            Air / Duo / e Serisi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Kart Izgarası (Telefonda 1, Tablette 2, Masaüstünde 3-4 sütun) -->
+                <div id="modelsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+                    <!-- JS tarafından doldurulur -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- GİZLİ İSTATİSTİKLER GÖRÜNÜMÜ (Sadece /istatistikler, #/istatistikler veya ?sayfa=istatistikler ile açılır) -->
+    <section id="statsView" class="hidden min-h-[75vh] py-12 sm:py-16 bg-apple-bg dark:bg-apple-darkBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-xs font-semibold text-apple-blue uppercase tracking-wider mb-1">
+                        <span class="w-2 h-2 rounded-full bg-apple-blue animate-ping"></span>
+                        Gizli Yönetim Görünümü
+                    </div>
+                    <h1 class="text-2xl sm:text-4xl font-bold tracking-tight">Site İstatistikleri</h1>
+                    <p class="text-apple-subtext dark:text-zinc-400 text-sm mt-1">
+                        Tüm kullanıcı etkileşimleri arka planda sessizce kaydedilmektedir.
+                    </p>
+                </div>
+                <a href="?" onclick="goHome(event)"
+                    class="self-start sm:self-auto min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium bg-apple-text text-white dark:bg-white dark:text-black hover:opacity-90 transition active:scale-95">
+                    ← Ana Sayfaya Dön
+                </a>
+            </div>
+
+            <!-- KPI Kartları -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-6">
+                <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                    <p class="text-[11px] sm:text-xs font-medium text-apple-subtext dark:text-zinc-400 mb-1">Toplam Görüntülenme</p>
+                    <p id="statPageViews" class="text-2xl sm:text-3xl font-bold tracking-tight">0</p>
+                    <p class="text-[10px] sm:text-[11px] text-emerald-600 dark:text-emerald-400 mt-1.5">Oturum bazlı +1 artar</p>
+                </div>
+                <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                    <p class="text-[11px] sm:text-xs font-medium text-apple-subtext dark:text-zinc-400 mb-1">Kart Tıklamaları</p>
+                    <p id="statModelClicks" class="text-2xl sm:text-3xl font-bold tracking-tight">0</p>
+                    <p class="text-[10px] sm:text-[11px] text-apple-subtext dark:text-zinc-400 mt-1.5">Detay &amp; ekleme</p>
+                </div>
+                <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                    <p class="text-[11px] sm:text-xs font-medium text-apple-subtext dark:text-zinc-400 mb-1">En Çok Kıyaslanan</p>
+                    <p id="statTopModel" class="text-base sm:text-xl font-bold tracking-tight truncate mt-0.5">—</p>
+                    <p id="statTopModelCount" class="text-[10px] sm:text-[11px] text-apple-blue mt-1.5">Henüz veri yok</p>
+                </div>
+                <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                    <p class="text-[11px] sm:text-xs font-medium text-apple-subtext dark:text-zinc-400 mb-1">Filtre Kullanımı</p>
+                    <p id="statFilterUses" class="text-2xl sm:text-3xl font-bold tracking-tight">0</p>
+                    <p class="text-[10px] sm:text-[11px] text-apple-subtext dark:text-zinc-400 mt-1.5">Seri bazlı filtreleme</p>
+                </div>
+            </div>
+
+            <!-- Filtre Dağılımı & Model Bazlı Etkileşimler -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 mb-6">
+                <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                    <h2 class="text-sm font-semibold mb-4">Filtre Kullanım Dağılımı</h2>
+                    <div id="filterBreakdownList" class="space-y-3 text-xs sm:text-sm"></div>
+                </div>
+                <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                    <h2 class="text-sm font-semibold mb-4">Model Bazlı Etkileşimler</h2>
+                    <ul id="modelStatsList" class="space-y-2 text-xs sm:text-sm max-h-60 overflow-y-auto pr-1"></ul>
+                </div>
+            </div>
+
+            <!-- Son Etkileşim Günlüğü -->
+            <div class="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm">
+                <h2 class="text-sm font-semibold mb-3">Son Analitik Olayları (Event Log)</h2>
+                <ul id="eventLogList" class="space-y-1.5 text-xs text-apple-subtext dark:text-zinc-400 max-h-56 overflow-y-auto pr-1"></ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ALT BİLGİ (FOOTER) -->
+    <footer class="border-t border-gray-200/80 dark:border-zinc-800/80 py-8 bg-apple-bg dark:bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-xs text-apple-subtext dark:text-zinc-400">
+                Bu web sitesi eğitim ve ödev amaçlı hazırlanmıştır. iPhone 12 (2020) – iPhone 18 Pro Max & Duo (2026) teknik özellik derlemesi.
+            </p>
+            <p class="text-[11px] text-gray-400 dark:text-zinc-600 mt-1">
+                © 2026 iPhone Evrimi Projesi • Google Analytics (gtag.js) entegrasyon şablonu dahildir.
+            </p>
+        </div>
+    </footer>
+
+    <!-- 7. MOBİL SABİT ALT GEZİNME ÇUBUĞU (Sticky Bottom Tab Bar - Sadece Telefon) -->
+    <nav id="mobileBottomNav" aria-label="Mobil gezinme menüsü" class="md:hidden fixed bottom-0 left-0 right-0 z-50 glass-nav border-t border-gray-200/80 dark:border-zinc-800/80 pb-safe">
+        <div class="grid grid-cols-2 h-14 max-w-md mx-auto">
+            <a href="#modeller" onclick="trackCustomEvent('mobile_tab', 'modeller')"
+                class="flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium text-apple-subtext dark:text-zinc-300 hover:text-apple-blue dark:hover:text-apple-blue transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                </svg>
+                <span>Modeller</span>
+            </a>
+            <a href="#karsilastirma" onclick="trackCustomEvent('mobile_tab', 'karsilastirma')"
+                class="flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium text-apple-subtext dark:text-zinc-300 hover:text-apple-blue dark:hover:text-apple-blue transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/>
+                </svg>
+                <span>Karşılaştır</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- BİLDİRİM TOAST KUTUSU (alert() yerine) -->
+    <div id="toast" class="fixed bottom-20 md:bottom-6 right-4 left-4 sm:left-auto sm:right-6 z-50 transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300 bg-apple-text dark:bg-white text-white dark:text-black px-5 py-3 rounded-2xl shadow-xl text-sm font-medium flex items-center justify-center sm:justify-start gap-2">
+        <svg class="w-4 h-4 shrink-0 text-emerald-400 dark:text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+        </svg>
+        <span id="toastMsg">Bildirim</span>
+    </div>
+
+    <!-- =================================================================
+         VERİTABANI, KARŞILAŞTIRMA, FİLTRELEME VE ANALİTİK SCRIPTLERİ
+         ================================================================= -->
+    <script>
+        // 1. iPhone Modelleri Veritabanı (2020 - 2026) - Detaylı Alanlar
+        const IPHONE_MODELS = [
+            // 2020
+            { id: '12', name: 'iPhone 12', year: 2020, category: 'standart', badge: 'Standart', screen: '6.1" OLED', hz: '60 Hz', chip: 'A14 Bionic', ram: '4 GB', storage: '64 / 128 / 256 GB', camera: '12 MP Çift Kamera', battery: '2815 mAh', material: 'Alüminyum / Ceramic Shield', port: 'Lightning + MagSafe', weight: '164 g', highlight: '5G ve MagSafe desteğinin başlangıcı' },
+            { id: '12-mini', name: 'iPhone 12 Mini', year: 2020, category: 'standart', badge: 'Kompakt', screen: '5.4" OLED', hz: '60 Hz', chip: 'A14 Bionic', ram: '4 GB', storage: '64 / 128 / 256 GB', camera: '12 MP Çift Kamera', battery: '2227 mAh', material: 'Alüminyum / Ceramic Shield', port: 'Lightning + MagSafe', weight: '135 g', highlight: 'En kompakt 5G akıllı telefon' },
+            { id: '12-pro', name: 'iPhone 12 Pro', year: 2020, category: 'pro', badge: 'Pro', screen: '6.1" OLED', hz: '60 Hz', chip: 'A14 Bionic', ram: '6 GB', storage: '128 / 256 / 512 GB', camera: '12 MP Üçlü + LiDAR', battery: '2815 mAh', material: 'Paslanmaz Çelik', port: 'Lightning + MagSafe', weight: '189 g', highlight: 'LiDAR tarayıcı ve ProRAW fotoğraf' },
+            { id: '12-pro-max', name: 'iPhone 12 Pro Max', year: 2020, category: 'pro', badge: 'Pro Max', screen: '6.7" OLED', hz: '60 Hz', chip: 'A14 Bionic', ram: '6 GB', storage: '128 / 256 / 512 GB', camera: '12 MP Üçlü + LiDAR', battery: '3687 mAh', material: 'Paslanmaz Çelik', port: 'Lightning + MagSafe', weight: '228 g', highlight: 'Sensör kaydırmalı optik sabitleme' },
+            // 2021
+            { id: '13', name: 'iPhone 13', year: 2021, category: 'standart', badge: 'Standart', screen: '6.1" OLED', hz: '60 Hz', chip: 'A15 Bionic', ram: '4 GB', storage: '128 / 256 / 512 GB', camera: '12 MP Çift Kamera', battery: '3227 mAh', material: 'Alüminyum / Ceramic Shield', port: 'Lightning + MagSafe', weight: '174 g', highlight: 'Küçülen çentik ve Sinematik Mod' },
+            { id: '13-mini', name: 'iPhone 13 Mini', year: 2021, category: 'standart', badge: 'Kompakt', screen: '5.4" OLED', hz: '60 Hz', chip: 'A15 Bionic', ram: '4 GB', storage: '128 / 256 / 512 GB', camera: '12 MP Çift Kamera', battery: '2406 mAh', material: 'Alüminyum / Ceramic Shield', port: 'Lightning + MagSafe', weight: '141 g', highlight: 'Apple’ın son mini iPhone modeli' },
+            { id: '13-pro', name: 'iPhone 13 Pro', year: 2021, category: 'pro', badge: 'Pro', screen: '6.1" OLED', hz: '120 Hz ProMotion', chip: 'A15 Bionic', ram: '6 GB', storage: '128 GB – 1 TB', camera: '12 MP Üçlü Kamera', battery: '3095 mAh', material: 'Paslanmaz Çelik', port: 'Lightning + MagSafe', weight: '204 g', highlight: 'İlk 120 Hz ProMotion ekran' },
+            { id: '13-pro-max', name: 'iPhone 13 Pro Max', year: 2021, category: 'pro', badge: 'Pro Max', screen: '6.7" OLED', hz: '120 Hz ProMotion', chip: 'A15 Bionic', ram: '6 GB', storage: '128 GB – 1 TB', camera: '12 MP Üçlü Kamera', battery: '4352 mAh', material: 'Paslanmaz Çelik', port: 'Lightning + MagSafe', weight: '240 g', highlight: 'Makro çekim ve dev batarya ömrü' },
+            // 2022
+            { id: '14', name: 'iPhone 14', year: 2022, category: 'standart', badge: 'Standart', screen: '6.1" OLED', hz: '60 Hz', chip: 'A15 Bionic', ram: '6 GB', storage: '128 / 256 / 512 GB', camera: '12 MP Çift Kamera', battery: '3279 mAh', material: 'Alüminyum / Ceramic Shield', port: 'Lightning + MagSafe', weight: '172 g', highlight: 'Trafik Kazası Algılama & Uydu SOS' },
+            { id: '14-plus', name: 'iPhone 14 Plus', year: 2022, category: 'standart', badge: 'Plus', screen: '6.7" OLED', hz: '60 Hz', chip: 'A15 Bionic', ram: '6 GB', storage: '128 / 256 / 512 GB', camera: '12 MP Çift Kamera', battery: '4325 mAh', material: 'Alüminyum / Ceramic Shield', port: 'Lightning + MagSafe', weight: '203 g', highlight: 'Büyük ekranlı standart Plus serisi' },
+            { id: '14-pro', name: 'iPhone 14 Pro', year: 2022, category: 'pro', badge: 'Dinamik Ada', screen: '6.1" OLED', hz: '120 Hz ProMotion', chip: 'A16 Bionic', ram: '6 GB', storage: '128 GB – 1 TB', camera: '48 MP Ana Kamera', battery: '3200 mAh', material: 'Paslanmaz Çelik', port: 'Lightning + MagSafe', weight: '206 g', highlight: 'Dinamik Ada ve 48 MP sensör' },
+            { id: '14-pro-max', name: 'iPhone 14 Pro Max', year: 2022, category: 'pro', badge: 'Dinamik Ada', screen: '6.7" OLED', hz: '120 Hz ProMotion', chip: 'A16 Bionic', ram: '6 GB', storage: '128 GB – 1 TB', camera: '48 MP Ana Kamera', battery: '4323 mAh', material: 'Paslanmaz Çelik', port: 'Lightning + MagSafe', weight: '240 g', highlight: 'Hep Açık Ekran (Always-On)' },
+            // 2023
+            { id: '15', name: 'iPhone 15', year: 2023, category: 'standart', badge: 'Standart', screen: '6.1" OLED', hz: '60 Hz', chip: 'A16 Bionic', ram: '6 GB', storage: '128 / 256 / 512 GB', camera: '48 MP Çift Kamera', battery: '3349 mAh', material: 'Alüminyum / Renkli Cam', port: 'USB-C (USB 2) + MagSafe', weight: '171 g', highlight: 'USB-C geçişi ve Dinamik Ada' },
+            { id: '15-plus', name: 'iPhone 15 Plus', year: 2023, category: 'standart', badge: 'Plus', screen: '6.7" OLED', hz: '60 Hz', chip: 'A16 Bionic', ram: '6 GB', storage: '128 / 256 / 512 GB', camera: '48 MP Çift Kamera', battery: '4383 mAh', material: 'Alüminyum / Renkli Cam', port: 'USB-C (USB 2) + MagSafe', weight: '201 g', highlight: 'Uzun pil ömrü ve USB-C' },
+            { id: '15-pro', name: 'iPhone 15 Pro', year: 2023, category: 'pro', badge: 'Titanyum', screen: '6.1" OLED', hz: '120 Hz ProMotion', chip: 'A17 Pro', ram: '8 GB', storage: '128 GB – 1 TB', camera: '48 MP Üçlü Kamera', battery: '3274 mAh', material: '5. Sınıf Titanyum', port: 'USB-C (10 Gbps) + MagSafe', weight: '187 g', highlight: 'Eylem Düğmesi ve 3 nm A17 Pro' },
+            { id: '15-pro-max', name: 'iPhone 15 Pro Max', year: 2023, category: 'pro', badge: 'Titanyum', screen: '6.7" OLED', hz: '120 Hz ProMotion', chip: 'A17 Pro', ram: '8 GB', storage: '256 GB – 1 TB', camera: '48 MP (5x Telefoto)', battery: '4422 mAh', material: '5. Sınıf Titanyum', port: 'USB-C (10 Gbps) + MagSafe', weight: '221 g', highlight: '5x tetraprizma optik zoom' },
+            // 2024
+            { id: '16', name: 'iPhone 16', year: 2024, category: 'standart', badge: 'Standart', screen: '6.1" OLED', hz: '60 Hz', chip: 'A18', ram: '8 GB', storage: '128 / 256 / 512 GB', camera: '48 MP Fusion', battery: '3561 mAh', material: 'Alüminyum / Ceramic Shield', port: 'USB-C + MagSafe 25W', weight: '170 g', highlight: 'Kamera Denetimi ve Apple Intelligence' },
+            { id: '16-plus', name: 'iPhone 16 Plus', year: 2024, category: 'standart', badge: 'Plus', screen: '6.7" OLED', hz: '60 Hz', chip: 'A18', ram: '8 GB', storage: '128 / 256 / 512 GB', camera: '48 MP Fusion', battery: '4674 mAh', material: 'Alüminyum / Ceramic Shield', port: 'USB-C + MagSafe 25W', weight: '199 g', highlight: 'Uzamsal video & yüksek pil' },
+            { id: '16-pro', name: 'iPhone 16 Pro', year: 2024, category: 'pro', badge: 'Pro', screen: '6.3" OLED', hz: '120 Hz ProMotion', chip: 'A18 Pro', ram: '8 GB', storage: '128 GB – 1 TB', camera: '48 MP Fusion', battery: '3582 mAh', material: 'Titanyum / İnce Çerçeve', port: 'USB-C (10 Gbps) + MagSafe 25W', weight: '199 g', highlight: '4K 120 fps Dolby Vision video' },
+            { id: '16-pro-max', name: 'iPhone 16 Pro Max', year: 2024, category: 'pro', badge: 'Pro Max', screen: '6.9" OLED', hz: '120 Hz ProMotion', chip: 'A18 Pro', ram: '8 GB', storage: '256 GB – 1 TB', camera: '48 MP Fusion', battery: '4685 mAh', material: 'Titanyum / İnce Çerçeve', port: 'USB-C (10 Gbps) + MagSafe 25W', weight: '227 g', highlight: '6.9 inç rekor ekran boyutu' },
+            // 2025
+            { id: '16e', name: 'iPhone 16e', year: 2025, category: 'special', badge: 'e Serisi', screen: '6.06" OLED', hz: '60 Hz', chip: 'A18', ram: '8 GB', storage: '128 / 256 / 512 GB', camera: '48 MP Fusion', battery: '4005 mAh', material: 'Alüminyum / Mat Cam', port: 'USB-C + Kablosuz Şarj', weight: '167 g', highlight: 'Apple C1 modemli uygun fiyatlı AI' },
+            { id: '17', name: 'iPhone 17', year: 2025, category: 'standart', badge: 'Standart', screen: '6.27" OLED', hz: '120 Hz ProMotion', chip: 'A19', ram: '8 GB', storage: '256 / 512 GB', camera: '48 MP Fusion', battery: '3692 mAh', material: 'Alüminyum / Ceramic Shield 2', port: 'USB-C + MagSafe 25W', weight: '177 g', highlight: 'Standart seride ilk 120 Hz ekran' },
+            { id: '17-pro', name: 'iPhone 17 Pro', year: 2025, category: 'pro', badge: 'Pro', screen: '6.27" OLED', hz: '120 Hz ProMotion', chip: 'A19 Pro', ram: '12 GB', storage: '256 GB – 1 TB', camera: '48 MP Fusion', battery: '4252 mAh', material: 'Buhar Odalı Alüminyum-Titanyum', port: 'USB-C (10 Gbps) + MagSafe', weight: '206 g', highlight: '12 GB RAM ve gelişmiş soğutma' },
+            { id: '17-pro-max', name: 'iPhone 17 Pro Max', year: 2025, category: 'pro', badge: 'Pro Max', screen: '6.86" OLED', hz: '120 Hz ProMotion', chip: 'A19 Pro', ram: '12 GB', storage: '256 GB – 2 TB', camera: '48 MP Fusion', battery: '5088 mAh', material: 'Buhar Odalı Alüminyum-Titanyum', port: 'USB-C (10 Gbps) + MagSafe', weight: '233 g', highlight: '5000 mAh barajını aşan ilk iPhone' },
+            { id: 'air', name: 'iPhone Air', year: 2025, category: 'special', badge: 'Ultra İnce (5.64mm)', screen: '6.5" OLED', hz: '120 Hz ProMotion', chip: 'A19 Pro', ram: '12 GB', storage: '256 GB – 1 TB', camera: '48 MP Fusion', battery: '3149 mAh', material: 'Titanyum Çerçeve (5.64 mm)', port: 'USB-C + MagSafe (eSIM)', weight: '165 g', highlight: 'Şimdiye kadarki en ince iPhone' },
+            // 2026
+            { id: '17e', name: 'iPhone 17e', year: 2026, category: 'special', badge: 'e Serisi', screen: '6.06" OLED', hz: '60 Hz', chip: 'A19', ram: '8 GB', storage: '128 / 256 / 512 GB', camera: '48 MP Fusion', battery: '4005 mAh', material: 'Alüminyum / Mat Cam', port: 'USB-C + MagSafe', weight: '169 g', highlight: 'Yeni nesil C1X modem & A19 gücü' },
+            { id: '18-pro', name: 'iPhone 18 Pro', year: 2026, category: 'pro', badge: '2026 Pro', screen: '6.3" OLED', hz: '120 Hz ProMotion', chip: 'A20 Pro', ram: '12 GB', storage: '256 GB – 1 TB', camera: '48 MP Fusion (f/1.48–4.0)', battery: '4056 mAh (60W)', weight: '211 g', material: 'Gelişmiş Titanyum / Ekran Altı sensör', port: 'USB-C (60W Hızlı Şarj) + MagSafe', highlight: 'Değişken diyafram ve 2 nm A20 Pro' },
+            { id: '18-pro-max', name: 'iPhone 18 Pro Max', year: 2026, category: 'pro', badge: '2026 Amiral', screen: '6.9" OLED', hz: '120 Hz ProMotion', chip: 'A20 Pro', ram: '12 GB', storage: '256 GB – 2 TB', camera: '48 MP Fusion (f/1.48–4.0)', battery: '5391 mAh (60W)', weight: '249 g', material: 'Gelişmiş Titanyum / Ekran Altı sensör', port: 'USB-C (60W Hızlı Şarj) + MagSafe', highlight: '5391 mAh dev batarya & 60W şarj' },
+            { id: 'duo', name: 'iPhone Duo', year: 2026, category: 'special', badge: 'Katlanabilir', screen: '7.6" İç / 5.4" Dış', hz: '120 Hz ProMotion', chip: 'A20 Pro', ram: '16 GB', storage: '512 GB – 2 TB', camera: '48 MP Fusion', battery: '4883 mAh (60W)', weight: '254 g', material: 'Titanyum Menteşe / Esnek OLED', port: 'USB-C (60W Hızlı Şarj) + MagSafe', highlight: 'Apple’ın ilk katlanabilir iPhone’u' }
+        ];
+
+        // 2. Analitik State & LocalStorage Yönetimi
+        const ANALYTICS_KEY = 'iphone_evrimi_analytics_v1';
+
+        function getDefaultAnalytics() {
+            return {
+                pageViews: 0,
+                modelClicks: 0,
+                filterUses: 0,
+                filterCounts: {},
+                compareCounts: {},
+                logs: []
+            };
+        }
+
+        function loadAnalytics() {
+            try {
+                const raw = localStorage.getItem(ANALYTICS_KEY);
+                const parsed = raw ? JSON.parse(raw) : getDefaultAnalytics();
+                if (!parsed.filterCounts) parsed.filterCounts = {};
+                if (!parsed.compareCounts) parsed.compareCounts = {};
+                if (!parsed.logs) parsed.logs = [];
+                return parsed;
+            } catch (e) {
+                return getDefaultAnalytics();
+            }
+        }
+
+        function saveAnalytics(data) {
+            try {
+                localStorage.setItem(ANALYTICS_KEY, JSON.stringify(data));
+            } catch (e) {
+                console.warn('LocalStorage erişimi kısıtlı:', e);
+            }
+        }
+
+        let analyticsData = loadAnalytics();
+
+        function logEvent(message) {
+            const time = new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            analyticsData.logs.unshift(`[${time}] ${message}`);
+            if (analyticsData.logs.length > 20) analyticsData.logs.pop();
+        }
+
+        function trackCustomEvent(eventName, label) {
+            if (typeof gtag === 'function') {
+                gtag('event', eventName, { 'event_label': label });
+            }
+            if (eventName === 'filter_change') {
+                analyticsData.filterUses++;
+                analyticsData.filterCounts[label] = (analyticsData.filterCounts[label] || 0) + 1;
+                logEvent(`Filtre değiştirildi: ${label}`);
+            } else if (eventName === 'model_click') {
+                analyticsData.modelClicks++;
+                logEvent(`Model incelendi: ${label}`);
+            } else if (eventName === 'compare_select') {
+                analyticsData.compareCounts[label] = (analyticsData.compareCounts[label] || 0) + 1;
+                logEvent(`Karşılaştırmaya eklendi: ${label}`);
+            } else {
+                logEvent(`Etkileşim: ${eventName} (${label})`);
+            }
+            saveAnalytics(analyticsData);
+            if (isStatsRoute()) renderAnalytics();
+        }
+
+        function isStatsRoute() {
+            return window.location.pathname.endsWith('/istatistikler')
+                || window.location.hash === '#/istatistikler'
+                || window.location.search.includes('sayfa=istatistikler');
+        }
+
+        function goHome(e) {
+            e.preventDefault();
+            if (window.location.hash === '#/istatistikler') {
+                window.location.hash = '';
+            } else {
+                const cleanPath = window.location.pathname.replace(/\/istatistikler$/, '') || '/';
+                window.history.pushState({}, '', cleanPath);
+            }
+            applyRoute();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function applyRoute() {
+            const mainEl = document.getElementById('mainContent');
+            const statsEl = document.getElementById('statsView');
+            const mobileNav = document.getElementById('mobileBottomNav');
+
+            if (isStatsRoute()) {
+                mainEl.classList.add('hidden');
+                if (mobileNav) mobileNav.classList.add('hidden');
+                statsEl.classList.remove('hidden');
+                renderAnalytics();
+            } else {
+                statsEl.classList.add('hidden');
+                mainEl.classList.remove('hidden');
+                if (mobileNav) mobileNav.classList.remove('hidden');
+            }
+        }
+
+        function renderAnalytics() {
+            if (!document.getElementById('statPageViews')) return;
+            document.getElementById('statPageViews').textContent = analyticsData.pageViews;
+            document.getElementById('statModelClicks').textContent = analyticsData.modelClicks;
+            document.getElementById('statFilterUses').textContent = analyticsData.filterUses;
+
+            let topName = '—';
+            let topCount = 0;
+            for (const [name, count] of Object.entries(analyticsData.compareCounts)) {
+                if (count > topCount) {
+                    topCount = count;
+                    topName = name;
+                }
+            }
+            document.getElementById('statTopModel').textContent = topName;
+            document.getElementById('statTopModelCount').textContent = topCount > 0 ? `${topCount} kez seçildi` : 'Henüz veri yok';
+
+            // Filtre Kullanım Dağılımı
+            const filterEl = document.getElementById('filterBreakdownList');
+            const filterEntries = Object.entries(analyticsData.filterCounts).sort((a, b) => b[1] - a[1]);
+            const maxFilter = filterEntries.length ? filterEntries[0][1] : 1;
+            filterEl.innerHTML = filterEntries.length
+                ? filterEntries.map(([name, count]) => `
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-medium">${name}</span>
+                            <span class="text-apple-subtext dark:text-zinc-400">${count} kullanım</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-gray-100 dark:bg-zinc-800 overflow-hidden">
+                            <div class="h-full rounded-full bg-apple-blue" style="width: ${Math.round((count / maxFilter) * 100)}%"></div>
+                        </div>
+                    </div>
+                `).join('')
+                : '<p class="text-xs italic text-apple-subtext dark:text-zinc-400">Henüz filtre kullanımı kaydedilmedi.</p>';
+
+            // Model Bazlı Etkileşimler
+            const modelEl = document.getElementById('modelStatsList');
+            const modelEntries = Object.entries(analyticsData.compareCounts).sort((a, b) => b[1] - a[1]);
+            modelEl.innerHTML = modelEntries.length
+                ? modelEntries.map(([name, count]) => `
+                    <li class="flex items-center justify-between py-2 border-b border-gray-200/50 dark:border-zinc-800/50 last:border-0">
+                        <span class="font-medium">${name}</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-apple-blue/10 text-apple-blue">${count} kez</span>
+                    </li>
+                `).join('')
+                : '<li class="text-xs italic text-apple-subtext dark:text-zinc-400">Henüz model etkileşimi kaydedilmedi.</li>';
+
+            const logEl = document.getElementById('eventLogList');
+            if (analyticsData.logs.length === 0) {
+                logEl.innerHTML = '<li class="italic">Henüz kayıtlı etkileşim yok.</li>';
+            } else {
+                logEl.innerHTML = analyticsData.logs.map(l => `<li class="py-1.5 border-b border-gray-200/50 dark:border-zinc-800/50 last:border-0">${l}</li>`).join('');
+            }
+        }
+
+        // 3. Toast Bildirim Yardımcısı
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMsg').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            }, 2500);
+        }
+
+        // 4. Karşılaştırma Aracı Mantığı
+        let selectedIds = ['12', '16-pro', '18-pro-max'];
+
+        function populateSelects() {
+            const slots = ['compareSlot1', 'compareSlot2', 'compareSlot3'];
+            slots.forEach((slotId, index) => {
+                const select = document.getElementById(slotId);
+                let options = index === 2 ? `<option value="">— Seçilmedi —</option>` : '';
+                options += IPHONE_MODELS.map(m =>
+                    `<option value="${m.id}" ${selectedIds[index] === m.id ? 'selected' : ''}>${m.name} (${m.year})</option>`
+                ).join('');
+                select.innerHTML = options;
+            });
+        }
+
+        function handleCompareChange(slotNum, modelId) {
+            selectedIds[slotNum - 1] = modelId;
+            if (modelId) {
+                const found = IPHONE_MODELS.find(m => m.id === modelId);
+                if (found) trackCustomEvent('compare_select', found.name);
+            }
+            renderComparisonTable();
+        }
+
+        function addToCompare(modelId) {
+            const found = IPHONE_MODELS.find(m => m.id === modelId);
+            if (!found) return;
+            trackCustomEvent('model_click', found.name);
+            if (!selectedIds[2]) {
+                selectedIds[2] = modelId;
+            } else {
+                selectedIds[1] = modelId;
+            }
+            trackCustomEvent('compare_select', found.name);
+            populateSelects();
+            renderComparisonTable();
+            showToast(`${found.name} karşılaştırmaya eklendi.`);
+            document.getElementById('karsilastirma').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function renderComparisonTable() {
+            const activeModels = selectedIds
+                .map(id => IPHONE_MODELS.find(m => m.id === id))
+                .filter(Boolean);
+
+            const thead = document.getElementById('compareTableHead');
+            const tbody = document.getElementById('compareTableBody');
+
+            thead.innerHTML = `
+                <th class="sticky left-0 z-20 sticky-col-shadow bg-apple-bg dark:bg-apple-darkCard p-3.5 sm:p-5 text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-apple-subtext dark:text-zinc-400 min-w-[125px] sm:min-w-[160px]">Özellik</th>
+                ${activeModels.map(m => `
+                    <th class="p-3.5 sm:p-5 font-bold text-sm sm:text-lg text-apple-text dark:text-white min-w-[165px] sm:min-w-[200px]">
+                        <div>${m.name}</div>
+                        <span class="inline-block mt-1 text-[10px] sm:text-[11px] font-medium px-2 py-0.5 rounded-full bg-apple-blue/10 text-apple-blue">${m.badge}</span>
+                    </th>
+                `).join('')}
+            `;
+
+            const rows = [
+                { label: 'Çıkış Yılı', key: 'year' },
+                { label: 'Ekran', key: 'screen' },
+                { label: 'Yenileme Hızı', key: 'hz' },
+                { label: 'İşlemci', key: 'chip' },
+                { label: 'RAM', key: 'ram' },
+                { label: 'Depolama', key: 'storage' },
+                { label: 'Kamera', key: 'camera' },
+                { label: 'Batarya', key: 'battery' },
+                { label: 'Malzeme', key: 'material' },
+                { label: 'Bağlantı / Şarj', key: 'port' },
+                { label: 'Ağırlık', key: 'weight' },
+                { label: 'Öne Çıkan', key: 'highlight' }
+            ];
+
+            tbody.innerHTML = rows.map(row => `
+                <tr class="group hover:bg-white/60 dark:hover:bg-zinc-900/50 transition-colors">
+                    <td class="sticky left-0 z-10 sticky-col-shadow bg-apple-bg dark:bg-apple-darkCard group-hover:bg-white dark:group-hover:bg-zinc-900 p-3.5 sm:p-5 font-medium text-apple-subtext dark:text-zinc-400 transition-colors">${row.label}</td>
+                    ${activeModels.map(m => `<td class="p-3.5 sm:p-5 font-semibold text-apple-text dark:text-zinc-100 leading-snug">${m[row.key]}</td>`).join('')}
+                </tr>
+            `).join('');
+        }
+
+        // 5. Model Kartları & Filtreleme
+        let currentFilter = 'all';
+
+        function setFilter(filter) {
+            currentFilter = filter;
+            const filterLabels = { all: 'Tümü', standart: 'Standart', pro: 'Pro Serisi', special: 'Air / Duo / e Serisi' };
+            trackCustomEvent('filter_change', filterLabels[filter] || filter);
+
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === filter) {
+                    btn.className = 'filter-btn shrink-0 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-apple-text text-white dark:bg-white dark:text-black';
+                } else {
+                    btn.className = 'filter-btn shrink-0 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white dark:bg-zinc-900 text-apple-text dark:text-zinc-300 border border-gray-200 dark:border-zinc-800 hover:bg-gray-100 dark:hover:bg-zinc-800';
+                }
+            });
+            renderModelsGrid();
+        }
+
+        function renderModelsGrid() {
+            const grid = document.getElementById('modelsGrid');
+            const filtered = currentFilter === 'all'
+                ? IPHONE_MODELS
+                : IPHONE_MODELS.filter(m => m.category === currentFilter);
+
+            grid.innerHTML = filtered.map(m => `
+                <article class="group flex flex-col justify-between p-4 sm:p-5 rounded-3xl bg-white dark:bg-apple-darkCard border border-gray-200/80 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 dark:bg-zinc-800 text-apple-subtext dark:text-zinc-300">
+                                ${m.year} • ${m.badge}
+                            </span>
+                            <span class="text-xs font-medium text-apple-blue shrink-0">${m.chip}</span>
+                        </div>
+                        <h3 class="text-lg font-bold tracking-tight mb-1">${m.name}</h3>
+                        <p class="text-[11px] text-apple-subtext dark:text-zinc-400 mb-4 line-clamp-1">${m.highlight}</p>
+                        <dl class="space-y-1.5 text-xs text-apple-subtext dark:text-zinc-400">
+                            <div class="flex justify-between gap-2"><dt>Ekran:</dt><dd class="font-medium text-apple-text dark:text-zinc-200 text-right">${m.screen}</dd></div>
+                            <div class="flex justify-between gap-2"><dt>RAM / Depolama:</dt><dd class="font-medium text-apple-text dark:text-zinc-200 text-right">${m.ram} • ${m.storage.split('/')[0].trim()}+</dd></div>
+                            <div class="flex justify-between gap-2"><dt>Kamera:</dt><dd class="font-medium text-apple-text dark:text-zinc-200 text-right">${m.camera}</dd></div>
+                            <div class="flex justify-between gap-2"><dt>Batarya:</dt><dd class="font-medium text-apple-text dark:text-zinc-200 text-right">${m.battery}</dd></div>
+                            <div class="flex justify-between gap-2"><dt>Bağlantı:</dt><dd class="font-medium text-apple-text dark:text-zinc-200 text-right truncate max-w-[160px]">${m.port}</dd></div>
+                        </dl>
+                    </div>
+                    <button onclick="addToCompare('${m.id}')"
+                        class="mt-5 w-full min-h-[44px] py-2.5 rounded-2xl text-xs font-semibold bg-apple-bg dark:bg-zinc-800 text-apple-text dark:text-white hover:bg-apple-blue hover:text-white dark:hover:bg-apple-blue transition-colors active:scale-[0.98]">
+                        + Karşılaştırmaya Ekle
+                    </button>
+                </article>
+            `).join('');
+        }
+
+        // 6. Karanlık / Aydınlık Tema Yönetimi
+        const themeToggle = document.getElementById('themeToggle');
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+        themeToggle.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            trackCustomEvent('theme_toggle', isDark ? 'dark' : 'light');
+        });
+
+        // 7. Başlangıç (Init)
+        window.addEventListener('hashchange', applyRoute);
+        window.addEventListener('popstate', applyRoute);
+        window.addEventListener('DOMContentLoaded', () => {
+            if (!isStatsRoute()) {
+                analyticsData.pageViews++;
+                logEvent('Sayfa yüklendi ve görüntülendi.');
+                saveAnalytics(analyticsData);
+            }
+
+            populateSelects();
+            renderComparisonTable();
+            renderModelsGrid();
+            applyRoute();
+        });
+    </script>
+</body>
+</html>
